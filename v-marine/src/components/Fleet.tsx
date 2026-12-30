@@ -39,7 +39,10 @@ function Panel({ s, index }: { s: Series; index: number }) {
             ))}
           </div>
         )}
-        <a href={`https://v-marine.com/${s.id === "nero" ? "nero-75" : s.id}`} className="btn btn-ghost mt-10">View the {s.name} range <span aria-hidden>→</span></a>
+        <div className="mt-10 flex flex-wrap gap-3">
+          <a href={`https://v-marine.com/${s.id === "nero" ? "nero-75" : s.id}`} className="btn btn-ghost">View the {s.name} range <span aria-hidden>→</span></a>
+          {s.id === "rise" && <a href="/rise-60/studio" className="btn btn-light">Design your Rise 60</a>}
+        </div>
       </div>
     </article>
   );
